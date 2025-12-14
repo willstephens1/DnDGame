@@ -1,0 +1,94 @@
+[
+    {
+        "merged": "com.dndgame.app-merged_res-32:/drawable_fighter_frame_1.png.flat",
+        "source": "com.dndgame.app-main-34:/drawable/fighter_frame_1.png"
+    },
+    {
+        "merged": "com.dndgame.app-merged_res-32:/drawable_fighter_frame_2.png.flat",
+        "source": "com.dndgame.app-main-34:/drawable/fighter_frame_2.png"
+    },
+    {
+        "merged": "com.dndgame.app-merged_res-32:/drawable_title_background.xml.flat",
+        "source": "com.dndgame.app-main-34:/drawable/title_background.xml"
+    },
+    {
+        "merged": "com.dndgame.app-merged_res-32:/drawable_button_red.xml.flat",
+        "source": "com.dndgame.app-main-34:/drawable/button_red.xml"
+    },
+    {
+        "merged": "com.dndgame.app-merged_res-32:/layout_activity_shop.xml.flat",
+        "source": "com.dndgame.app-main-34:/layout/activity_shop.xml"
+    },
+    {
+        "merged": "com.dndgame.app-merged_res-32:/drawable_character_panel_bg.xml.flat",
+        "source": "com.dndgame.app-main-34:/drawable/character_panel_bg.xml"
+    },
+    {
+        "merged": "com.dndgame.app-merged_res-32:/layout_activity_battle.xml.flat",
+        "source": "com.dndgame.app-main-34:/layout/activity_battle.xml"
+    },
+    {
+        "merged": "com.dndgame.app-merged_res-32:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.dndgame.app-main-34:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.dndgame.app-merged_res-32:/drawable_bg_main.png.flat",
+        "source": "com.dndgame.app-main-34:/drawable/bg_main.png"
+    },
+    {
+        "merged": "com.dndgame.app-merged_res-32:/drawable_title_logo.png.flat",
+        "source": "com.dndgame.app-main-34:/drawable/title_logo.png"
+    },
+    {
+        "merged": "com.dndgame.app-merged_res-32:/drawable_game_title.png.flat",
+        "source": "com.dndgame.app-main-34:/drawable/game_title.png"
+    },
+    {
+        "merged": "com.dndgame.app-merged_res-32:/drawable_background_main.png.flat",
+        "source": "com.dndgame.app-main-34:/drawable/background_main.png"
+    },
+    {
+        "merged": "com.dndgame.app-merged_res-32:/layout_activity_dice_test.xml.flat",
+        "source": "com.dndgame.app-main-34:/layout/activity_dice_test.xml"
+    },
+    {
+        "merged": "com.dndgame.app-merged_res-32:/drawable_fighter_frame_4.png.flat",
+        "source": "com.dndgame.app-main-34:/drawable/fighter_frame_4.png"
+    },
+    {
+        "merged": "com.dndgame.app-merged_res-32:/drawable_button_blue.xml.flat",
+        "source": "com.dndgame.app-main-34:/drawable/button_blue.xml"
+    },
+    {
+        "merged": "com.dndgame.app-merged_res-32:/drawable_btn_fight.png.flat",
+        "source": "com.dndgame.app-main-34:/drawable/btn_fight.png"
+    },
+    {
+        "merged": "com.dndgame.app-merged_res-32:/drawable_button_green.xml.flat",
+        "source": "com.dndgame.app-main-34:/drawable/button_green.xml"
+    },
+    {
+        "merged": "com.dndgame.app-merged_res-32:/drawable_fighter_frame_3.png.flat",
+        "source": "com.dndgame.app-main-34:/drawable/fighter_frame_3.png"
+    },
+    {
+        "merged": "com.dndgame.app-merged_res-32:/drawable_button_orange.xml.flat",
+        "source": "com.dndgame.app-main-34:/drawable/button_orange.xml"
+    },
+    {
+        "merged": "com.dndgame.app-merged_res-32:/layout_activity_main.xml.flat",
+        "source": "com.dndgame.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.dndgame.app-merged_res-32:/drawable_btn_exit.png.flat",
+        "source": "com.dndgame.app-main-34:/drawable/btn_exit.png"
+    },
+    {
+        "merged": "com.dndgame.app-merged_res-32:/drawable_btn_shop.png.flat",
+        "source": "com.dndgame.app-main-34:/drawable/btn_shop.png"
+    },
+    {
+        "merged": "com.dndgame.app-merged_res-32:/layout_activity_character_creation.xml.flat",
+        "source": "com.dndgame.app-main-34:/layout/activity_character_creation.xml"
+    }
+]

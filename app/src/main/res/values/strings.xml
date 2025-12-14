@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">D&amp;D Adventure</string>
+    <string name="create_character">Create New Character</string>
+    <string name="continue_adventure">Continue Adventure</string>
+    <string name="visit_shop">Visit Shop</string>
+    <string name="find_enemy">Find Enemy</string>
+    <string name="attack">Attack</string>
+    <string name="run">Run</string>
+    <string name="battle">Battle</string>
+    <string name="shop">Weapon Shop</string>
+</resources>

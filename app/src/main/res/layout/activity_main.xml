@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_main">
+
+    <!-- Left side: Title and Buttons -->
+    <LinearLayout
+        android:id="@+id/leftPanel"
+        android:layout_width="380dp"
+        android:layout_height="match_parent"
+        android:layout_alignParentLeft="true"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="32dp">
+
+        <!-- Game Title -->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/title_logo"
+            android:adjustViewBounds="true"
+            android:scaleType="fitCenter"
+            android:maxHeight="90dp"
+            android:padding="4dp"
+            android:layout_marginBottom="28dp"/>
+
+        <!-- Fight Button -->
+        <ImageButton
+            android:id="@+id/btnFight"
+            android:layout_width="252dp"
+            android:layout_height="58dp"
+            android:src="@drawable/btn_fight"
+            android:background="@android:color/transparent"
+            android:scaleType="fitCenter"
+            android:padding="2dp"
+            android:layout_marginBottom="14dp"
+            android:contentDescription="Fight"/>
+
+        <!-- Shop Button -->
+        <ImageButton
+            android:id="@+id/btnShop"
+            android:layout_width="252dp"
+            android:layout_height="58dp"
+            android:src="@drawable/btn_shop"
+            android:background="@android:color/transparent"
+            android:scaleType="fitCenter"
+            android:padding="2dp"
+            android:layout_marginBottom="14dp"
+            android:contentDescription="Shop"/>
+
+        <!-- Exit Button -->
+        <ImageButton
+            android:id="@+id/btnExit"
+            android:layout_width="252dp"
+            android:layout_height="58dp"
+            android:src="@drawable/btn_exit"
+            android:background="@android:color/transparent"
+            android:scaleType="fitCenter"
+            android:padding="2dp"
+            android:contentDescription="Exit"/>
+
+    </LinearLayout>
+
+    <!-- Right side: Player Info -->
+    <ScrollView
+        android:layout_width="350dp"
+        android:layout_height="match_parent"
+        android:layout_alignParentRight="true"
+        android:background="#AA000000"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="⚔️ CHARACTER INFO ⚔️"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#FFD700"
+                android:gravity="center"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:id="@+id/tvCharacterInfo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No character created"
+                android:textSize="16sp"
+                android:textColor="#FFFFFF"
+                android:lineSpacingExtra="4dp"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</RelativeLayout>

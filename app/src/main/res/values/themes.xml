@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DnDGame" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#8B4513</item>
+        <item name="colorPrimaryDark">#5D2E0F</item>
+        <item name="colorAccent">#FFD700</item>
+    </style>
+</resources>
